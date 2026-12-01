@@ -32,33 +32,40 @@
       </div>
     </section>
 
-    <!-- 技能展示區（版本 A：進度條版） -->
+    <!-- 技能展示區（左邊三條淺藍由深到淺，右邊三條薄荷綠由深到淺） -->
     <section id="skills" class="card">
       <h2>✨ 個人技能</h2>
       <div class="skills-bars-grid">
-        <div class="skill-bar-item">
-          <div class="skill-info"><span>💃 舞蹈律動</span><span>80%</span></div>
-          <div class="progress-bg"><div class="progress-fill fill-pink" style="width: 80%;"></div></div>
+        <!-- 左欄：淺藍色系（上到下由深到淺） -->
+        <div class="skills-col">
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>💃 舞蹈律動</span><span>80%</span></div>
+            <div class="progress-bg"><div class="progress-fill blue-1" style="width: 80%;"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>👗 穿衣搭配</span><span>65%</span></div>
+            <div class="progress-bg"><div class="progress-fill blue-2" style="width: 65%;"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>🧁 料理烘焙</span><span>60%</span></div>
+            <div class="progress-bg"><div class="progress-fill blue-3" style="width: 60%;"></div></div>
+          </div>
         </div>
-        <div class="skill-bar-item">
-          <div class="skill-info"><span>📦 空間收納</span><span>70%</span></div>
-          <div class="progress-bg"><div class="progress-fill fill-yellow" style="width: 70%;"></div></div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-info"><span>👗 穿衣搭配</span><span>65%</span></div>
-          <div class="progress-bg"><div class="progress-fill fill-mint" style="width: 65%;"></div></div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-info"><span>🏃‍♀️ 運動競技</span><span>60%</span></div>
-          <div class="progress-bg"><div class="progress-fill fill-lavender" style="width: 60%;"></div></div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-info"><span>🧁 料理烘焙</span><span>60%</span></div>
-          <div class="progress-bg"><div class="progress-fill fill-pink" style="width: 60%;"></div></div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-info"><span>🎀 手作工藝</span><span>55%</span></div>
-          <div class="progress-bg"><div class="progress-fill fill-yellow" style="width: 55%;"></div></div>
+
+        <!-- 右欄：薄荷綠色系（上到下由深到淺） -->
+        <div class="skills-col">
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>📦 空間收納</span><span>70%</span></div>
+            <div class="progress-bg"><div class="progress-fill mint-1" style="width: 70%;"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>🏃‍♀️ 運動競技</span><span>60%</span></div>
+            <div class="progress-bg"><div class="progress-fill mint-2" style="width: 60%;"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>🎀 手作工藝</span><span>55%</span></div>
+            <div class="progress-bg"><div class="progress-fill mint-3" style="width: 55%;"></div></div>
+          </div>
         </div>
       </div>
     </section>
@@ -98,33 +105,54 @@
 
     <!-- 專案作品集展示 -->
     <section id="projects" class="card">
-      <h2>🎬 舞台作品集</h2>
+      <h2>🎬 舞台作品集 <span class="hint-text">（點擊專輯封面可試聽歌曲 🎵）</span></h2>
       <div class="projects-grid">
         <!-- 作品 1 -->
         <article class="project-card">
-          <div class="project-tag tag-pink">獨立成發《Eternity》</div>
-          <h3>ENHYPEN - Sweet Venom</h3>
-          <p class="project-role"><strong>擔當位置：</strong>朴成訓 位</p>
-          <p class="project-desc">市三韓研 25 屆獨立成發《Eternity》舞台演出，展現俐落舞步與舞台張力。</p>
-          <a href="https://youtube.com/shorts/zdPlfF5rIyk?si=U0OTMSnLQW0ItEdg" target="_blank" class="project-link">觀看演出影片 ↗</a>
+          <div>
+            <div class="project-tag tag-pink">四校聯合成發《Picturesque》</div>
+            <h3>ENHYPEN - Brought the Heat Back</h3>
+            <div class="album-cover-wrapper" onclick="toggleAudio('audio1', this)" title="點擊試聽 / 暫停">
+              <img src="cover1.jpg" alt="Brought the Heat Back 封面" class="album-cover">
+              <div class="play-overlay">▶ 點擊試聽</div>
+            </div>
+            <audio id="audio1" src="song1.mp3"></audio>
+            <p class="project-role"><strong>擔當位置：</strong>朴綜星 位</p>
+            <p class="project-desc">四校聯合成發《Picturesque》舞台演出，展現俐落舞步與舞台張力。</p>
+          </div>
+          <a href="https://youtu.be/b_f2jFex34U" target="_blank" class="project-link">觀看演出影片 ↗</a>
         </article>
 
         <!-- 作品 2 -->
         <article class="project-card">
-          <div class="project-tag tag-yellow">獨立成發《Eternity》</div>
-          <h3>NCT DREAM - Yogurt Shake</h3>
-          <p class="project-role"><strong>擔當位置：</strong>李楷燦 位</p>
-          <p class="project-desc">市三韓研 25 屆獨立成發《Eternity》舞台演出，詮釋清爽充滿活力的青春舞台魅力。</p>
-          <a href="https://youtu.be/0HZfDN98Xio?si=5XXTv_R91Jsp8k9R" target="_blank" class="project-link">觀看演出影片 ↗</a>
+          <div>
+            <div class="project-tag tag-yellow">三重高中校內小型成果展</div>
+            <h3>ENHYPEN - XO</h3>
+            <div class="album-cover-wrapper" onclick="toggleAudio('audio2', this)" title="點擊試聽 / 暫停">
+              <img src="cover2.jpg" alt="XO 封面" class="album-cover">
+              <div class="play-overlay">▶ 點擊試聽</div>
+            </div>
+            <audio id="audio2" src="song2.mp3"></audio>
+            <p class="project-role"><strong>擔當位置：</strong>朴成訓 位</p>
+            <p class="project-desc">三重高中校內小型成果展舞台演出，詮釋清爽充滿活力的青春舞台魅力。</p>
+          </div>
+          <a href="https://youtu.be/eVxvrQQgLTQ" target="_blank" class="project-link">觀看演出影片 ↗</a>
         </article>
 
         <!-- 作品 3 -->
         <article class="project-card">
-          <div class="project-tag tag-mint">獨立成發《Resplendence》</div>
-          <h3>aespa KARINA Solo - UP</h3>
-          <p class="project-role"><strong>擔當位置：</strong>KARINA 位</p>
-          <p class="project-desc">市三韓研 26 屆獨立成發《Resplendence》舞台演出，挑戰高強度 Solo 編舞與氣場展現。</p>
-          <a href="https://youtube.com/shorts/Sor-YWn2PdI?si=N0jvyI_NlId_C6mi" target="_blank" class="project-link">觀看演出影片 ↗</a>
+          <div>
+            <div class="project-tag tag-mint">三重高中高中部第26屆畢業典禮</div>
+            <h3>TWS - OVERDRIVE</h3>
+            <div class="album-cover-wrapper" onclick="toggleAudio('audio3', this)" title="點擊試聽 / 暫停">
+              <img src="cover3.jpg" alt="OVERDRIVE 封面" class="album-cover">
+              <div class="play-overlay">▶ 點擊試聽</div>
+            </div>
+            <audio id="audio3" src="song3.mp3"></audio>
+            <p class="project-role"><strong>擔當位置：</strong>韓志薰 位</p>
+            <p class="project-desc">三重高中高中部第26屆畢業典禮舞台演出，以充滿感染力的律動為青春留下閃亮回憶。</p>
+          </div>
+          <a href="https://youtu.be/VFbzZNtiOyQ" target="_blank" class="project-link">觀看演出影片 ↗</a>
         </article>
       </div>
     </section>
@@ -139,10 +167,53 @@
       </div>
     </section>
   </main>
+
   <!-- 回到頂部按鈕 -->
   <a href="#about" class="back-to-top" title="回到頂部">↑</a>
+
   <footer>
     <p>© 2026 王渝晴 Yuching Wang. Designed with Macaron Palette.</p>
   </footer>
+
+  <!-- 點擊專輯封面試聽歌曲的互動程式 -->
+  <script>
+    function toggleAudio(audioId, wrapper) {
+      const targetAudio = document.getElementById(audioId);
+      const allAudios = document.querySelectorAll('audio');
+      const allWrappers = document.querySelectorAll('.album-cover-wrapper');
+
+      // 如果點到正在播放的那首，就暫停它
+      if (!targetAudio.paused) {
+        targetAudio.pause();
+        wrapper.classList.remove('playing');
+        wrapper.querySelector('.play-overlay').textContent = '▶ 點擊試聽';
+        return;
+      }
+
+      // 先暫停其他正在播放的歌曲
+      allAudios.forEach(audio => {
+        audio.pause();
+        audio.currentTime = 0;
+      });
+      allWrappers.forEach(w => {
+        w.classList.remove('playing');
+        w.querySelector('.play-overlay').textContent = '▶ 點擊試聽';
+      });
+
+      // 播放選中的歌曲
+      targetAudio.play().then(() => {
+        wrapper.classList.add('playing');
+        wrapper.querySelector('.play-overlay').textContent = '⏸ 試聽播放中...';
+      }).catch(() => {
+        alert('尚未放入音檔（' + targetAudio.getAttribute('src') + '），放入資料夾後即可點擊試聽喔！');
+      });
+
+      // 播完自動恢復狀態
+      targetAudio.onended = () => {
+        wrapper.classList.remove('playing');
+        wrapper.querySelector('.play-overlay').textContent = '▶ 點擊試聽';
+      };
+    }
+  </script>
 </body>
 </html>
