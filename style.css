@@ -85,6 +85,12 @@ h2 {
   padding-bottom: 0.5rem;
 }
 
+.hint-text {
+  font-size: 0.9rem;
+  font-weight: normal;
+  color: var(--text-light);
+}
+
 /* 個人資訊區塊 */
 .hero-section {
   display: flex;
@@ -107,8 +113,7 @@ h2 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  /* 若你的照片需要轉正，可調整這裡的角度，例如 rotate(90deg) 或 rotate(0deg) */
-  transform: rotate(90deg); 
+  transform: rotate(0deg);
 }
 
 .hero-info h1 {
@@ -132,6 +137,52 @@ h2 {
   font-weight: bold;
   margin-bottom: 0.8rem;
 }
+
+/* 技能展示區 - 版本 A：進度條版（左淺藍由深到淺，右薄荷綠由深到淺） */
+.skills-bars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem 2rem;
+}
+
+.skills-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.progress-bg {
+  width: 100%;
+  height: 14px;
+  background-color: var(--bg-cream);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--pink-light);
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.6s ease;
+}
+
+/* 左欄：淺藍色（上到下由深到淺） */
+.blue-1 { background-color: #6BB5E0; }
+.blue-2 { background-color: #8ECAEE; }
+.blue-3 { background-color: #B4DDF6; }
+
+/* 右欄：薄荷綠（上到下由深到淺） */
+.mint-1 { background-color: #68C39E; }
+.mint-2 { background-color: #8FD5B8; }
+.mint-3 { background-color: #B9E7D4; }
 
 /* 工作／經歷時間軸 */
 .timeline {
@@ -234,6 +285,54 @@ h2 {
   color: var(--text-main);
 }
 
+/* 三張專輯封面大小一致且精巧 */
+.album-cover-wrapper {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 0.35rem 0 0.75rem 0;
+  border: 2px solid var(--white);
+  box-shadow: 0 3px 10px rgba(92, 75, 81, 0.12);
+  cursor: pointer;
+}
+
+.album-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.album-cover-wrapper:hover .album-cover {
+  transform: scale(1.05);
+}
+
+.play-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(92, 75, 81, 0.78);
+  color: var(--white);
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: bold;
+  padding: 0.22rem 0;
+  transition: background-color 0.3s ease;
+}
+
+.album-cover-wrapper.playing {
+  border-color: var(--pink-main);
+  box-shadow: 0 0 0 3px var(--pink-light);
+}
+
+.album-cover-wrapper.playing .play-overlay {
+  background: rgba(216, 108, 136, 0.92);
+}
+
 .project-role {
   font-size: 0.9rem;
   color: var(--pink-dark);
@@ -297,6 +396,7 @@ footer {
   color: var(--text-light);
   font-size: 0.9rem;
 }
+
 /* 回到頂部浮動按鈕 */
 .back-to-top {
   position: fixed;
@@ -322,41 +422,6 @@ footer {
   transform: translateY(-4px);
   background-color: var(--pink-dark);
 }
-
-/* 技能展示區 - 版本 A：進度條版 */
-.skills-bars-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.2rem 2rem;
-}
-
-.skill-info {
-  display: flex;
-  justify-content: space-between;
-  font-weight: bold;
-  margin-bottom: 0.4rem;
-  font-size: 0.95rem;
-}
-
-.progress-bg {
-  width: 100%;
-  height: 14px;
-  background-color: var(--bg-cream);
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid var(--pink-light);
-}
-
-.progress-fill {
-  height: 100%;
-  border-radius: 10px;
-  transition: width 0.6s ease;
-}
-
-.fill-pink { background-color: var(--pink-main); }
-.fill-yellow { background-color: #F7D969; }
-.fill-mint { background-color: #95D5B2; }
-.fill-lavender { background-color: #C8B6FF; }
 
 /* 手機版響應式設計 (< 600px) */
 @media (max-width: 600px) {

@@ -182,7 +182,6 @@
       const allAudios = document.querySelectorAll('audio');
       const allWrappers = document.querySelectorAll('.album-cover-wrapper');
 
-      // 如果點到正在播放的那首，就暫停它
       if (!targetAudio.paused) {
         targetAudio.pause();
         wrapper.classList.remove('playing');
@@ -190,7 +189,6 @@
         return;
       }
 
-      // 先暫停其他正在播放的歌曲
       allAudios.forEach(audio => {
         audio.pause();
         audio.currentTime = 0;
@@ -200,7 +198,6 @@
         w.querySelector('.play-overlay').textContent = '▶ 點擊試聽';
       });
 
-      // 播放選中的歌曲
       targetAudio.play().then(() => {
         wrapper.classList.add('playing');
         wrapper.querySelector('.play-overlay').textContent = '⏸ 試聽播放中...';
@@ -208,7 +205,6 @@
         alert('尚未放入音檔（' + targetAudio.getAttribute('src') + '），放入資料夾後即可點擊試聽喔！');
       });
 
-      // 播完自動恢復狀態
       targetAudio.onended = () => {
         wrapper.classList.remove('playing');
         wrapper.querySelector('.play-overlay').textContent = '▶ 點擊試聽';
