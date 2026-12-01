@@ -133,6 +133,139 @@ h2 {
   margin-bottom: 0.8rem;
 }
 
+/* 工作／經歷時間軸 */
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+  border-left: 3px solid var(--pink-light);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 1.8rem;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -2.65rem;
+  top: 0.3rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--pink-main);
+  border: 3px solid var(--white);
+  box-shadow: 0 0 0 3px var(--pink-light);
+}
+
+.timeline-content {
+  background-color: var(--bg-cream);
+  padding: 1.2rem;
+  border-radius: 16px;
+  border: 1px solid var(--pink-light);
+  transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateX(6px);
+}
+
+.timeline-date {
+  display: inline-block;
+  background-color: var(--lavender-macaron);
+  color: var(--text-main);
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 0.2rem 0.7rem;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-content h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+  color: var(--pink-dark);
+}
+
+/* 專案作品集卡片網格（電腦版三欄） */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.project-card {
+  background-color: var(--bg-cream);
+  border: 2px solid var(--pink-light);
+  border-radius: 20px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 作業要求：hover 放大浮起過場動畫 */
+.project-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(255, 158, 181, 0.25);
+}
+
+.project-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 0.25rem 0.7rem;
+  border-radius: 12px;
+  margin-bottom: 0.8rem;
+}
+
+.tag-pink { background-color: var(--pink-light); color: var(--pink-dark); }
+.tag-yellow { background-color: var(--yellow-macaron); color: var(--text-main); }
+.tag-mint { background-color: var(--mint-macaron); color: var(--text-main); }
+
+.project-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-main);
+}
+
+.project-role {
+  font-size: 0.9rem;
+  color: var(--pink-dark);
+  margin-bottom: 0.6rem;
+}
+
+.project-desc {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-bottom: 1.2rem;
+  flex-grow: 1;
+}
+
+.project-link {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  background-color: var(--white);
+  color: var(--pink-dark);
+  border: 1.5px solid var(--pink-main);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.project-link:hover {
+  background-color: var(--pink-main);
+  color: var(--white);
+}
+
 /* 聯絡按鈕 */
 .contact-links {
   display: flex;
@@ -178,5 +311,8 @@ footer {
   .hero-section {
     flex-direction: column;
     text-align: center;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr;
   }
 }
