@@ -1,0 +1,182 @@
+:root {
+  --bg-cream: #FFF9FA;
+  --pink-light: #FFE4EC;
+  --pink-main: #FF9EB5;
+  --pink-dark: #D86C88;
+  --yellow-macaron: #FFF3B0;
+  --mint-macaron: #D8F3DC;
+  --lavender-macaron: #E8DFF5;
+  --text-main: #5C4B51;
+  --text-light: #8A757C;
+  --white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth; /* 作業要求：錨點平滑捲動 */
+}
+
+body {
+  font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* 導覽列 */
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  box-shadow: 0 2px 12px rgba(255, 158, 181, 0.15);
+  z-index: 100;
+}
+
+.nav-brand {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--pink-dark);
+  letter-spacing: 1px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-main);
+  margin-left: 1.5rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--pink-dark);
+}
+
+/* 主容器與卡片 */
+.container {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.2rem;
+}
+
+.card {
+  background: var(--white);
+  border-radius: 24px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 24px rgba(255, 158, 181, 0.12);
+  border: 2px solid var(--pink-light);
+}
+
+h2 {
+  color: var(--pink-dark);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  border-bottom: 2px dashed var(--pink-light);
+  padding-bottom: 0.5rem;
+}
+
+/* 個人資訊區塊 */
+.hero-section {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: linear-gradient(135deg, #FFFFFF 0%, var(--pink-light) 100%);
+}
+
+.avatar-wrapper {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid var(--white);
+  box-shadow: 0 6px 16px rgba(216, 108, 136, 0.25);
+  flex-shrink: 0;
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* 若你的照片需要轉正，可調整這裡的角度，例如 rotate(90deg) 或 rotate(0deg) */
+  transform: rotate(90deg); 
+}
+
+.hero-info h1 {
+  font-size: 1.8rem;
+  color: var(--text-main);
+  margin-bottom: 0.3rem;
+}
+
+.en-name {
+  font-size: 1.1rem;
+  color: var(--pink-dark);
+  font-weight: normal;
+}
+
+.subtitle {
+  display: inline-block;
+  background-color: var(--yellow-macaron);
+  padding: 0.25rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+/* 聯絡按鈕 */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn-macaron {
+  text-decoration: none;
+  color: var(--text-main);
+  padding: 0.7rem 1.4rem;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-macaron:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(255, 158, 181, 0.3);
+}
+
+.btn-pink { background-color: var(--pink-light); }
+.btn-yellow { background-color: var(--yellow-macaron); }
+.btn-mint { background-color: var(--mint-macaron); }
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+/* 手機版響應式設計 (< 600px) */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .nav-links a {
+    margin: 0 0.5rem;
+    font-size: 0.9rem;
+  }
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+}
