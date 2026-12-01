@@ -297,7 +297,31 @@ footer {
   color: var(--text-light);
   font-size: 0.9rem;
 }
+/* 回到頂部浮動按鈕 */
+.back-to-top {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 46px;
+  height: 46px;
+  background-color: var(--pink-main);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(216, 108, 136, 0.35);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  z-index: 99;
+}
 
+.back-to-top:hover {
+  transform: translateY(-4px);
+  background-color: var(--pink-dark);
+}
 /* 手機版響應式設計 (< 600px) */
 @media (max-width: 600px) {
   .navbar {
