@@ -322,6 +322,36 @@ footer {
   transform: translateY(-4px);
   background-color: var(--pink-dark);
 }
+
+/* 技能展示區 - 版本 B：標籤雲版 */
+.skills-tags-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0;
+}
+
+.skill-tag {
+  border-radius: 30px;
+  font-weight: bold;
+  color: var(--text-main);
+  box-shadow: 0 4px 10px rgba(255, 158, 181, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.skill-tag:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 6px 15px rgba(255, 158, 181, 0.3);
+}
+
+.tag-lg { font-size: 1.2rem; padding: 0.8rem 1.6rem; }
+.tag-md { font-size: 1.05rem; padding: 0.65rem 1.3rem; }
+.tag-sm { font-size: 0.95rem; padding: 0.5rem 1.1rem; }
+.tag-lavender { background-color: var(--lavender-macaron); }
+
 /* 手機版響應式設計 (< 600px) */
 @media (max-width: 600px) {
   .navbar {
